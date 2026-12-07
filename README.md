@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0164-maximum-gap) |
+| [0242-valid-anagram](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Prefix Sum
@@ -106,4 +107,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0470-implement-rand10-using-rand7) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0242-valid-anagram) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
