@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0059-spiral-matrix-ii) |
 | [0136-single-number](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0136-single-number) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0164-maximum-gap) |
 | [0283-move-zeroes](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0283-move-zeroes) |
 | [0885-spiral-matrix-iii](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0885-spiral-matrix-iii) |
@@ -120,4 +121,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 <!---LeetCode Topics End-->
