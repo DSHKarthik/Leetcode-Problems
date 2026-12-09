@@ -2,7 +2,6 @@ import java.util.*;
 class Solution {
     public int evalRPN(String[] tokens) {
         Stack<Integer> st = new Stack<>();
-
         for (String token : tokens) {
             if (token.equals("+") || token.equals("-") || token.equals("*") || token.equals("/")) {
                 int right = st.pop();
@@ -26,7 +25,6 @@ class Solution {
                 st.push(Integer.parseInt(token));
             }
         }
-
         return st.pop();
     }
 }
