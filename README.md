@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 ## Stack
 |  |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0470-implement-rand10-using-rand7](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/0470-implement-rand10-using-rand7) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/DSHKarthik/Leetcode-Problems/tree/master/0062-unique-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik007-coder/Leetcode-Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Enumeration
 |  |
